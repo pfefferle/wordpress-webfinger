@@ -4,7 +4,7 @@
 - Donate link: https://notiz.blog/donate/
 - Tags: discovery, webfinger, JRD, ostatus, activitypub
 - Requires at least: 6.4
-- Tested up to: 7.1
+- Tested up to: 7.2
 - Stable tag: 4.1.0
 - Requires PHP: 7.4
 - License: MIT

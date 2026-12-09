@@ -5,7 +5,7 @@
 - Tags: discovery, webfinger, JRD, ostatus, activitypub
 - Requires at least: 6.4
 - Tested up to: 7.2
-- Stable tag: 4.1.0
+- Stable tag: 4.2.0
 - Requires PHP: 7.4
 - License: MIT
 - License URI: https://opensource.org/licenses/MIT
@@ -95,6 +95,13 @@ This version drops classic WebFinger (XRD) support to keep the plugin lightweigh
 ## Changelog
 
 Project maintained on github at [pfefferle/wordpress-webfinger](https://github.com/pfefferle/wordpress-webfinger).
+
+### 4.2.0
+
+* Added: Support for internationalized handles, the host of an `acct:` resource is compared case-insensitively and in its IDNA A-label form (`xn--…`)
+* Added: `normalize_webfinger_host()` function
+* Changed: The `acct:` resource of a site with an IDN domain uses the A-label, and percent-encodings in the userpart are written in uppercase (`%CE%B5` instead of `%ce%b5`)
+* Fixed: Lookups with a `+` in the userpart never matched
 
 ### 4.1.0
 

@@ -3,7 +3,7 @@
  * Plugin Name: WebFinger
  * Plugin URI: https://github.com/pfefferle/wordpress-webfinger
  * Description: WebFinger for WordPress
- * Version: 4.1.0
+ * Version: 4.2.0
  * Requires at least: 6.4
  * Author: Matthias Pfefferle
  * Author URI: https://notiz.blog/
